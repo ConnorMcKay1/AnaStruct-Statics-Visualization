@@ -5,7 +5,7 @@
   <tr>
     <td align="center">
       <img src="images/cross_section_view(1).png" height="300" width="600">
-      br
+      <br>
       <img src="images/cross_section_view(2).png" height="300" width="600">
     </td>
   </tr>
